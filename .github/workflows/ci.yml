@@ -52,8 +52,10 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - name: app.js parsen
-        run: node -e "new Function(require('fs').readFileSync('src/static/app.js','utf8'))"
+      - name: app.js und demo.js parsen
+        run: |
+          node -e "new Function(require('fs').readFileSync('src/static/app.js','utf8'))"
+          node -e "new Function(require('fs').readFileSync('demo/demo.js','utf8'))"
 
   powershell:
     name: PowerShell-Skripte (Windows PowerShell 5.1)

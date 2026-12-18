@@ -49,7 +49,12 @@ async function api(method, url, data, isForm = false) {
     else { opt.headers['Content-Type'] = 'application/json'; opt.body = JSON.stringify(data); }
   }
   const r = await fetch(url, opt);
-  if (r.status === 401) { location.href = '/login'; throw new Error('Nicht angemeldet.'); }
+  if (r.status === 401) {
+    // Live-Demo (demo/demo.js) kennt keine Anmeldeseite
+    if (window.UP_HOOKS && window.UP_HOOKS.unauthorized) window.UP_HOOKS.unauthorized();
+    else location.href = '/login';
+    throw new Error('Nicht angemeldet.');
+  }
   let j = null;
   try { j = await r.json(); } catch { /* kein JSON */ }
   if (!r.ok) {
@@ -145,6 +150,7 @@ function passwordDialog(forced = false) {
 }
 
 async function logout() {
+  if (window.UP_HOOKS && window.UP_HOOKS.logout) { window.UP_HOOKS.logout(); return; }
   try { await api('POST', '/api/logout', {}); } catch { /* egal */ }
   location.href = '/login';
 }

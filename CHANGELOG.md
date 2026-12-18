@@ -6,6 +6,9 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Versi
 
 ## [Unreleased]
 
+### Hinzugefügt
+- Live-Demo auf GitHub Pages: das unveränderte Backend läuft per Pyodide im Browser, Rollenwechsel über eine Demo-Leiste
+
 ## [0.1.0] - 2026-12-18
 
 Erste öffentliche Version.

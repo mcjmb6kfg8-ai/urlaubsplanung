@@ -14,3 +14,4 @@ tests/ export-ignore
 .gitleaks.toml export-ignore
 requirements-dev.txt export-ignore
 docs/images/ export-ignore
+demo/ export-ignore

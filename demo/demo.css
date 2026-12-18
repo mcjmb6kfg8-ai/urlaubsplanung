@@ -1,0 +1,33 @@
+/* Live-Demo: Leiste oben und Ladeanzeige */
+.demo-bar {
+  display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
+  padding: 7px 20px; background: #fff7d6; color: #5c4400; border-bottom: 1px solid #f0d77a;
+  font-size: 13px;
+}
+.demo-badge { background: #f0b429; color: #3b2b00; font-weight: 800; letter-spacing: .08em; font-size: 11px; padding: 2px 8px; border-radius: 6px; }
+.demo-text { opacity: .85; }
+.demo-roles { display: inline-flex; align-items: center; gap: 6px; margin-left: auto; font-weight: 600; }
+.demo-roles button {
+  border: 1px solid #e2c55c; background: #fffbea; color: #5c4400; padding: 4px 11px; border-radius: 14px;
+  cursor: pointer; font: inherit; font-weight: 600;
+}
+.demo-roles button:hover { background: #fff2c2; }
+.demo-roles button.active { background: #5c4400; border-color: #5c4400; color: #fff; }
+.demo-link { color: #5c4400; font-weight: 600; text-decoration: none; }
+.demo-link:hover { text-decoration: underline; }
+
+.demo-loader {
+  position: fixed; inset: 0; z-index: 1000; display: grid; place-items: center;
+  background: radial-gradient(circle at 20% 20%, #d0161f, #8f0d13 70%); transition: opacity .35s;
+}
+.demo-loader.done { opacity: 0; pointer-events: none; }
+.demo-loader-card { background: #fff; border-radius: 18px; padding: 36px 40px; width: min(480px, 92vw); text-align: center; box-shadow: 0 30px 80px rgba(0,0,0,.35); }
+.demo-logo { display: inline-grid; place-items: center; width: 52px; height: 52px; border-radius: 14px; background: #c4121a; color: #fff; font-size: 28px; margin-bottom: 12px; }
+.demo-loader h1 { font-size: 21px; margin: 0 0 8px; }
+.demo-sub { color: #687389; font-size: 13.5px; line-height: 1.5; margin: 0 0 20px; }
+.demo-progress { height: 8px; border-radius: 4px; background: #eef1f6; overflow: hidden; }
+.demo-progress span { display: block; height: 100%; width: 0; background: linear-gradient(90deg, #c4121a, #f0b429); transition: width .4s; }
+.demo-step { font-size: 13px; color: #1b2333; margin: 12px 0 0; min-height: 1.4em; }
+.demo-loader.error .demo-step { color: #cf3339; font-weight: 600; }
+
+@media (max-width: 760px) { .demo-text { display: none; } .demo-roles { margin-left: 0; } }

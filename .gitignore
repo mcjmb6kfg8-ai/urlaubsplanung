@@ -29,6 +29,9 @@ __pycache__/
 .coverage
 htmlcov/
 wheels/
+_site/
+package/
+pyodide-*.tgz
 dist/
 build/
 

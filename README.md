@@ -10,12 +10,21 @@
 ![Python](https://img.shields.io/badge/Python-3.9%E2%80%933.13-3776AB?logo=python&logoColor=white)
 ![SQLite](https://img.shields.io/badge/Datenbank-SQLite-003B57?logo=sqlite)
 [![Lizenz: MIT](https://img.shields.io/badge/Lizenz-MIT-blue)](LICENSE)
+[![Live-Demo](https://img.shields.io/badge/Live--Demo-im_Browser_testen-c4121a)](https://mcjmb6kfg8-ai.github.io/urlaubsplanung/)
 
-**[⬇️ Download](https://github.com/mcjmb6kfg8-ai/urlaubsplanung/releases/latest)** · **[🚀 Schnellstart](#schnellstart)** · **[🖥️ Windows Server](docs/installation-windows-server.md)** · **[📝 Changelog](CHANGELOG.md)**
+**[▶️ Live-Demo](https://mcjmb6kfg8-ai.github.io/urlaubsplanung/)** · **[⬇️ Download](https://github.com/mcjmb6kfg8-ai/urlaubsplanung/releases/latest)** · **[🚀 Schnellstart](#schnellstart)** · **[🖥️ Windows Server](docs/installation-windows-server.md)** · **[📝 Changelog](CHANGELOG.md)**
 
 <img src="docs/images/kalender.png" alt="Teamkalender mit Urlaub, Rufbereitschaft, Projektterminen und Anwesenheitszeile" width="900">
 
 </div>
+
+---
+
+## Live-Demo
+
+**[Demo öffnen](https://mcjmb6kfg8-ai.github.io/urlaubsplanung/)** – ohne Installation und ohne Anmeldung ausprobieren.
+
+Die Demo ist die echte Anwendung: Das Python-Backend aus `src/` läuft per [Pyodide](https://pyodide.org) (WebAssembly) direkt im Browser, mit Demo-Team und Beispieldaten. Über die Leiste oben wechselst du zwischen **Teamleitung**, **Mitarbeiter** und **Administration**. Jeder Besucher hat seine eigene Kopie; es werden keine Daten an einen Server gesendet, Neuladen setzt alles zurück. Nicht verfügbar sind nur serverseitige Dinge wie AD-Anmeldung und Sicherungen.
 
 ---
 
@@ -143,6 +152,7 @@ src/            Anwendung (Flask, SQLite) – app.py, Logik, Templates, static/
 tests/          pytest-Suite (API-Szenarien und Logik)
 deploy/         PowerShell-Skripte und web.config für Windows Server
 docs/           Installationsanleitung, Screenshots
+demo/           Live-Demo: Pyodide-Start, Build-Skript, Smoke-Test
 .github/        CI, Secret-Scan, CodeQL, Releases, Dependabot
 ```
 
