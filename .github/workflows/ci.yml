@@ -25,7 +25,7 @@ jobs:
       matrix:
         include:
           # 3.9 = Python von macOS (Command Line Tools), 3.13 = Ziel auf Windows Server
-          - { os: ubuntu-latest, python: "3.9" }
+          - { os: ubuntu-24.04, python: "3.9" }   # 3.9 gibt es für ubuntu-latest (26.04) nicht mehr
           - { os: ubuntu-latest, python: "3.13" }
           - { os: windows-latest, python: "3.13" }
     steps:
