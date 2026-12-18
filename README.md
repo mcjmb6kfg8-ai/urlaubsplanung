@@ -18,6 +18,10 @@
 
 </div>
 
+> [!WARNING]
+> **Projekt in Entwicklung – Nutzung auf eigene Verantwortung, keine Gewähr.**
+> Die Software wird kostenlos und ohne geschäftliche Absichten bereitgestellt. Es gibt keine Zusage, dass sie fehlerfrei, sicher oder für einen bestimmten Zweck geeignet ist, und keinen Anspruch auf Support oder Updates. Wer sie produktiv einsetzt, ist als Betreiber für Prüfung, sicheren Betrieb, Datensicherung und Datenschutz selbst verantwortlich. Sicherheitslücken bitte wie in [SECURITY.md](SECURITY.md) beschrieben melden.
+
 ---
 
 ## Live-Demo
