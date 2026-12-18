@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ title }}</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%232350b8%22/%3E%3Crect x=%227%22 y=%229%22 width=%2218%22 height=%2216%22 rx=%222%22 fill=%22white%22/%3E%3Crect x=%229%22 y=%2214%22 width=%227%22 height=%223%22 fill=%22%232bb3a3%22/%3E%3Crect x=%2213%22 y=%2219%22 width=%2210%22 height=%223%22 fill=%22%23e2603f%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="logo">▦</span><span id="appTitle">{{ title }}</span></div>
+    <nav id="nav"></nav>
+    <div class="usermenu" id="userMenu"></div>
+  </header>
+  <main id="view"><div class="loading">Lade …</div></main>
+  <div id="modalRoot"></div>
+  <div id="toasts"></div>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

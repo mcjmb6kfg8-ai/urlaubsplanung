@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Sicherheitslücke melden (vertraulich)
+    url: https://github.com/mcjmb6kfg8-ai/urlaubsplanung/security/advisories/new
+    about: Sicherheitsprobleme bitte nie öffentlich als Issue, sondern über die private Meldung.

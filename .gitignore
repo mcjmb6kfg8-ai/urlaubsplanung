@@ -1,0 +1,43 @@
+# ---------------------------------------------------------------------------
+# Secrets & lokale Daten – NIEMALS committen
+# ---------------------------------------------------------------------------
+# Datenbank, Sitzungsschlüssel (secret.key), Admin-Startpasswort, Sicherungen
+data/
+backup/
+*.db
+*.db-wal
+*.db-shm
+# Lokale Konfiguration (Server, AD-Gruppen …) – ins Repo gehört nur config.example.ini
+config.ini
+# Schlüssel und Zertifikate
+*.key
+*.pfx
+*.p12
+*.pem
+*.cer
+.env
+.env.*
+
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+wheels/
+dist/
+build/
+
+# ---------------------------------------------------------------------------
+# Betriebssystem & Editoren
+# ---------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp

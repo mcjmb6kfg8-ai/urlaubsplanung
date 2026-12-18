@@ -1,0 +1,10 @@
+title = "Urlaubsplanung – Gitleaks-Konfiguration"
+
+[extend]
+useDefault = true
+
+# Ausnahmen eng halten: nur bekannte Demo-/Testwerte, keine Regeln pauschal abschalten.
+[[allowlists]]
+description = "Öffentlich dokumentierte Demo- und Testpasswörter"
+regexTarget = "match"
+regexes = ['''Demo-2026!''', '''Admin-Test-2026''', '''Neues-Admin-2030''']
